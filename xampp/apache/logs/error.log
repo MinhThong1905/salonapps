@@ -1,0 +1,154 @@
+[Mon Jun 23 07:42:14.814539 2025] [ssl:warn] [pid 18064:tid 456] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jun 23 07:42:14.863220 2025] [ssl:warn] [pid 18064:tid 456] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jun 23 07:42:14.901329 2025] [mpm_winnt:notice] [pid 18064:tid 456] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Jun 23 07:42:14.901329 2025] [mpm_winnt:notice] [pid 18064:tid 456] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Jun 23 07:42:14.901329 2025] [core:notice] [pid 18064:tid 456] AH00094: Command line: 'C:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Mon Jun 23 07:42:14.909610 2025] [mpm_winnt:notice] [pid 18064:tid 456] AH00418: Parent: Created child process 3096
+[Mon Jun 23 07:42:15.294669 2025] [ssl:warn] [pid 3096:tid 456] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jun 23 07:42:15.328761 2025] [ssl:warn] [pid 3096:tid 456] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jun 23 07:42:15.361009 2025] [mpm_winnt:notice] [pid 3096:tid 456] AH00354: Child: Starting 150 worker threads.
+[Mon Jun 23 07:47:24.618267 2025] [ssl:warn] [pid 15720:tid 472] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jun 23 07:47:24.653008 2025] [ssl:warn] [pid 15720:tid 472] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jun 23 07:47:24.681485 2025] [mpm_winnt:notice] [pid 15720:tid 472] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Jun 23 07:47:24.681485 2025] [mpm_winnt:notice] [pid 15720:tid 472] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Jun 23 07:47:24.681485 2025] [core:notice] [pid 15720:tid 472] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Mon Jun 23 07:47:24.686593 2025] [mpm_winnt:notice] [pid 15720:tid 472] AH00418: Parent: Created child process 3868
+[Mon Jun 23 07:47:25.007680 2025] [ssl:warn] [pid 3868:tid 468] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jun 23 07:47:25.041239 2025] [ssl:warn] [pid 3868:tid 468] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jun 23 07:47:25.070753 2025] [mpm_winnt:notice] [pid 3868:tid 468] AH00354: Child: Starting 150 worker threads.
+[Sat Jun 28 14:57:17.425468 2025] [ssl:warn] [pid 8036:tid 212] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Jun 28 14:57:17.475040 2025] [core:warn] [pid 8036:tid 212] AH00098: pid file C:/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sat Jun 28 14:57:17.479050 2025] [ssl:warn] [pid 8036:tid 212] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Jun 28 14:57:17.536285 2025] [mpm_winnt:notice] [pid 8036:tid 212] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Sat Jun 28 14:57:17.536285 2025] [mpm_winnt:notice] [pid 8036:tid 212] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sat Jun 28 14:57:17.536285 2025] [core:notice] [pid 8036:tid 212] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Sat Jun 28 14:57:17.536285 2025] [mpm_winnt:notice] [pid 8036:tid 212] AH00418: Parent: Created child process 5380
+[Sat Jun 28 14:57:17.820554 2025] [ssl:warn] [pid 5380:tid 440] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Jun 28 14:57:17.854159 2025] [ssl:warn] [pid 5380:tid 440] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Jun 28 14:57:17.890213 2025] [mpm_winnt:notice] [pid 5380:tid 440] AH00354: Child: Starting 150 worker threads.
+[Mon Jul 14 09:50:34.002802 2025] [ssl:warn] [pid 20900:tid 416] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jul 14 09:50:34.037355 2025] [core:warn] [pid 20900:tid 416] AH00098: pid file C:/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Jul 14 09:50:34.039869 2025] [ssl:warn] [pid 20900:tid 416] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jul 14 09:50:34.426031 2025] [mpm_winnt:notice] [pid 20900:tid 416] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Jul 14 09:50:34.426031 2025] [mpm_winnt:notice] [pid 20900:tid 416] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Jul 14 09:50:34.426031 2025] [core:notice] [pid 20900:tid 416] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Mon Jul 14 09:50:34.429554 2025] [mpm_winnt:notice] [pid 20900:tid 416] AH00418: Parent: Created child process 8800
+[Mon Jul 14 09:50:34.675136 2025] [ssl:warn] [pid 8800:tid 444] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jul 14 09:50:34.707724 2025] [ssl:warn] [pid 8800:tid 444] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jul 14 09:50:34.736853 2025] [mpm_winnt:notice] [pid 8800:tid 444] AH00354: Child: Starting 150 worker threads.
+[Mon Jul 14 11:00:57.799345 2025] [php:warn] [pid 8800:tid 1912] [client ::1:57521] PHP Warning:  Undefined variable $Rollno in C:\\xampp\\htdocs\\CS7\\AddStudent.php on line 23, referer: http://localhost/CS7/
+[Mon Jul 14 11:03:07.585394 2025] [php:warn] [pid 8800:tid 1916] [client ::1:57564] PHP Warning:  Undefined variable $Rollno in C:\\xampp\\htdocs\\CS7\\AddStudent.php on line 23, referer: http://localhost/CS7/
+[Mon Jul 14 11:03:07.586396 2025] [php:warn] [pid 8800:tid 1916] [client ::1:57564] PHP Warning:  Undefined variable $Rollno in C:\\xampp\\htdocs\\CS7\\AddStudent.php on line 29, referer: http://localhost/CS7/
+[Mon Jul 14 11:03:07.586396 2025] [php:warn] [pid 8800:tid 1916] [client ::1:57564] PHP Warning:  Undefined variable $StName in C:\\xampp\\htdocs\\CS7\\AddStudent.php on line 29, referer: http://localhost/CS7/
+[Mon Jul 14 11:03:07.586396 2025] [php:warn] [pid 8800:tid 1916] [client ::1:57564] PHP Warning:  Undefined variable $Address in C:\\xampp\\htdocs\\CS7\\AddStudent.php on line 29, referer: http://localhost/CS7/
+[Mon Jul 14 11:03:07.586396 2025] [php:warn] [pid 8800:tid 1916] [client ::1:57564] PHP Warning:  Undefined variable $Email in C:\\xampp\\htdocs\\CS7\\AddStudent.php on line 29, referer: http://localhost/CS7/
+[Mon Jul 14 11:03:14.076550 2025] [php:warn] [pid 8800:tid 1928] [client ::1:57565] PHP Warning:  Undefined variable $Rollno in C:\\xampp\\htdocs\\CS7\\AddStudent.php on line 23, referer: http://localhost/CS7/
+[Mon Jul 21 07:54:54.920748 2025] [ssl:warn] [pid 9292:tid 444] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jul 21 07:54:54.952347 2025] [core:warn] [pid 9292:tid 444] AH00098: pid file C:/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Jul 21 07:54:54.952347 2025] [ssl:warn] [pid 9292:tid 444] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jul 21 07:54:55.303009 2025] [mpm_winnt:notice] [pid 9292:tid 444] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Jul 21 07:54:55.303009 2025] [mpm_winnt:notice] [pid 9292:tid 444] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Jul 21 07:54:55.303009 2025] [core:notice] [pid 9292:tid 444] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Mon Jul 21 07:54:55.306044 2025] [mpm_winnt:notice] [pid 9292:tid 444] AH00418: Parent: Created child process 11432
+[Mon Jul 21 07:54:55.536313 2025] [ssl:warn] [pid 11432:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jul 21 07:54:55.569278 2025] [ssl:warn] [pid 11432:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jul 21 07:54:55.584152 2025] [mpm_winnt:notice] [pid 11432:tid 452] AH00354: Child: Starting 150 worker threads.
+[Mon Jul 21 10:17:48.842641 2025] [php:warn] [pid 11432:tid 1940] [client ::1:54917] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:17:48.842641 2025] [php:warn] [pid 11432:tid 1940] [client ::1:54917] PHP Warning:  Undefined variable $Password in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:17:48.843648 2025] [php:error] [pid 11432:tid 1940] [client ::1:54917] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ID' in 'field list' in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php:25\nStack trace:\n#0 C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php(25): mysqli_query(Object(mysqli), 'select ID, User...')\n#1 {main}\n  thrown in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 25, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:18:04.088123 2025] [php:warn] [pid 11432:tid 1936] [client ::1:54918] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:18:04.088123 2025] [php:warn] [pid 11432:tid 1936] [client ::1:54918] PHP Warning:  Undefined variable $Password in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:18:04.094435 2025] [php:error] [pid 11432:tid 1936] [client ::1:54918] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ID' in 'field list' in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php:25\nStack trace:\n#0 C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php(25): mysqli_query(Object(mysqli), 'select ID, User...')\n#1 {main}\n  thrown in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 25, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:21:05.419960 2025] [php:warn] [pid 11432:tid 1940] [client ::1:54939] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:21:05.420962 2025] [php:warn] [pid 11432:tid 1940] [client ::1:54939] PHP Warning:  Undefined variable $Password in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:21:05.420962 2025] [php:error] [pid 11432:tid 1940] [client ::1:54939] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ID' in 'field list' in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php:25\nStack trace:\n#0 C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php(25): mysqli_query(Object(mysqli), 'select ID, User...')\n#1 {main}\n  thrown in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 25, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:24:54.219764 2025] [php:warn] [pid 11432:tid 1936] [client ::1:54959] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:24:54.220775 2025] [php:warn] [pid 11432:tid 1936] [client ::1:54959] PHP Warning:  Undefined variable $Password in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:24:54.220775 2025] [php:error] [pid 11432:tid 1936] [client ::1:54959] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ID' in 'field list' in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php:25\nStack trace:\n#0 C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php(25): mysqli_query(Object(mysqli), 'select ID, User...')\n#1 {main}\n  thrown in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 25, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:27:19.126435 2025] [php:warn] [pid 11432:tid 1940] [client ::1:54972] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:27:19.126435 2025] [php:warn] [pid 11432:tid 1940] [client ::1:54972] PHP Warning:  Undefined variable $Password in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:27:19.126435 2025] [php:error] [pid 11432:tid 1940] [client ::1:54972] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ID' in 'field list' in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php:25\nStack trace:\n#0 C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php(25): mysqli_query(Object(mysqli), 'select ID, User...')\n#1 {main}\n  thrown in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 25, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:29:05.343664 2025] [php:warn] [pid 11432:tid 1936] [client ::1:54980] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:29:05.343664 2025] [php:warn] [pid 11432:tid 1936] [client ::1:54980] PHP Warning:  Undefined variable $Password in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:29:05.344676 2025] [php:error] [pid 11432:tid 1936] [client ::1:54980] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ID' in 'field list' in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php:25\nStack trace:\n#0 C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php(25): mysqli_query(Object(mysqli), 'select ID, User...')\n#1 {main}\n  thrown in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 25, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:31:15.465386 2025] [php:warn] [pid 11432:tid 1940] [client ::1:55014] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:31:15.465386 2025] [php:warn] [pid 11432:tid 1940] [client ::1:55014] PHP Warning:  Undefined variable $Password in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:31:19.738246 2025] [php:warn] [pid 11432:tid 1940] [client ::1:55014] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 21 10:31:19.738246 2025] [php:warn] [pid 11432:tid 1940] [client ::1:55014] PHP Warning:  Undefined variable $Password in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 23, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 09:58:55.638566 2025] [ssl:warn] [pid 20536:tid 460] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jul 28 09:58:55.687059 2025] [core:warn] [pid 20536:tid 460] AH00098: pid file C:/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Jul 28 09:58:55.696057 2025] [ssl:warn] [pid 20536:tid 460] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jul 28 09:58:56.240046 2025] [mpm_winnt:notice] [pid 20536:tid 460] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Jul 28 09:58:56.240046 2025] [mpm_winnt:notice] [pid 20536:tid 460] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Jul 28 09:58:56.240046 2025] [core:notice] [pid 20536:tid 460] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Mon Jul 28 09:58:56.260681 2025] [mpm_winnt:notice] [pid 20536:tid 460] AH00418: Parent: Created child process 4464
+[Mon Jul 28 09:58:56.717696 2025] [ssl:warn] [pid 4464:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jul 28 09:58:56.781473 2025] [ssl:warn] [pid 4464:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Jul 28 09:58:56.830079 2025] [mpm_winnt:notice] [pid 4464:tid 448] AH00354: Child: Starting 150 worker threads.
+[Mon Jul 28 10:01:46.364490 2025] [php:error] [pid 4464:tid 1912] [client ::1:51905] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\\xampp\\htdocs\\Lab8\\DB_Connect.php:2\nStack trace:\n#0 C:\\xampp\\htdocs\\Lab8\\DB_Connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'user_management')\n#1 C:\\xampp\\htdocs\\Lab8\\Registerprocess.php(2): include('C:\\\\xampp\\\\htdocs...')\n#2 {main}\n  thrown in C:\\xampp\\htdocs\\Lab8\\DB_Connect.php on line 2, referer: http://localhost/Lab8/
+[Mon Jul 28 10:14:40.098896 2025] [php:error] [pid 4464:tid 1920] [client ::1:52109] script 'C:/xampp/htdocs/Login_DB.php' not found or unable to stat
+[Mon Jul 28 10:17:57.788958 2025] [php:error] [pid 4464:tid 1932] [client ::1:52132] script 'C:/xampp/htdocs/Login_DB.php' not found or unable to stat
+[Mon Jul 28 10:18:25.623251 2025] [php:error] [pid 4464:tid 1920] [client ::1:52137] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown database 'user_management' in C:\\xampp\\htdocs\\Lab8\\DB_Connect.php:2\nStack trace:\n#0 C:\\xampp\\htdocs\\Lab8\\DB_Connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'user_management')\n#1 C:\\xampp\\htdocs\\Lab8\\Loginprocess.php(2): include('C:\\\\xampp\\\\htdocs...')\n#2 {main}\n  thrown in C:\\xampp\\htdocs\\Lab8\\DB_Connect.php on line 2, referer: http://localhost/Lab8/LoginJS.php
+[Mon Jul 28 10:20:41.828035 2025] [php:warn] [pid 4464:tid 1920] [client ::1:52154] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 27, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 10:20:41.829584 2025] [php:warn] [pid 4464:tid 1920] [client ::1:52154] PHP Warning:  Undefined variable $Password in C:\\xampp\\htdocs\\Lab8\\Website\\Login_DB.php on line 27, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 10:26:53.856094 2025] [php:warn] [pid 4464:tid 1932] [client ::1:52233] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 29, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 10:26:53.856094 2025] [php:warn] [pid 4464:tid 1932] [client ::1:52233] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 35, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 10:26:53.856094 2025] [php:warn] [pid 4464:tid 1932] [client ::1:52233] PHP Warning:  Undefined variable $Password in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 35, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 10:26:53.857653 2025] [php:error] [pid 4464:tid 1932] [client ::1:52233] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php:36\nStack trace:\n#0 C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php(36): mysqli_query(Object(mysqli), 'Insert into use...')\n#1 {main}\n  thrown in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 36, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 10:41:51.360623 2025] [php:warn] [pid 4464:tid 1932] [client ::1:52369] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 29, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 10:41:51.362981 2025] [php:warn] [pid 4464:tid 1932] [client ::1:52369] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 35, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 10:41:51.362981 2025] [php:warn] [pid 4464:tid 1932] [client ::1:52369] PHP Warning:  Undefined variable $Password in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 35, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 10:41:51.362981 2025] [php:error] [pid 4464:tid 1932] [client ::1:52369] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php:36\nStack trace:\n#0 C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php(36): mysqli_query(Object(mysqli), 'Insert into use...')\n#1 {main}\n  thrown in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 36, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 10:49:27.822764 2025] [php:warn] [pid 4464:tid 1920] [client ::1:52394] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 29, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 10:49:27.822764 2025] [php:warn] [pid 4464:tid 1920] [client ::1:52394] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 35, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 10:49:27.822764 2025] [php:warn] [pid 4464:tid 1920] [client ::1:52394] PHP Warning:  Undefined variable $Password in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 35, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 10:49:27.822764 2025] [php:error] [pid 4464:tid 1920] [client ::1:52394] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php:36\nStack trace:\n#0 C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php(36): mysqli_query(Object(mysqli), 'Insert into use...')\n#1 {main}\n  thrown in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 36, referer: http://localhost/Lab8/Website/
+[Mon Jul 28 10:52:21.862346 2025] [php:warn] [pid 4464:tid 1932] [client ::1:52406] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 29
+[Mon Jul 28 10:52:38.413930 2025] [php:warn] [pid 4464:tid 1920] [client ::1:52407] PHP Warning:  Undefined array key "txtPassword" in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 21, referer: http://localhost/Lab8/Website/Register_DB.php
+[Mon Jul 28 10:57:13.162303 2025] [php:warn] [pid 4464:tid 1892] [client ::1:52490] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 29
+[Mon Jul 28 10:59:02.287918 2025] [php:warn] [pid 4464:tid 1892] [client ::1:52521] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 29
+[Mon Jul 28 11:00:20.267092 2025] [php:warn] [pid 4464:tid 1904] [client ::1:52526] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 29
+[Mon Jul 28 11:02:08.163822 2025] [php:warn] [pid 4464:tid 1904] [client ::1:52552] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 29
+[Mon Jul 28 11:02:39.511440 2025] [php:warn] [pid 4464:tid 1892] [client ::1:52553] PHP Warning:  Undefined variable $Username in C:\\xampp\\htdocs\\Lab8\\Website\\Register_DB.php on line 29
+[Fri Feb 27 09:02:43.665327 2026] [ssl:warn] [pid 8196:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Feb 27 09:02:43.707045 2026] [core:warn] [pid 8196:tid 448] AH00098: pid file C:/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Fri Feb 27 09:02:43.709044 2026] [ssl:warn] [pid 8196:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Feb 27 09:02:43.767812 2026] [mpm_winnt:notice] [pid 8196:tid 448] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Fri Feb 27 09:02:43.767812 2026] [mpm_winnt:notice] [pid 8196:tid 448] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Fri Feb 27 09:02:43.767812 2026] [core:notice] [pid 8196:tid 448] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Fri Feb 27 09:02:43.772887 2026] [mpm_winnt:notice] [pid 8196:tid 448] AH00418: Parent: Created child process 13396
+[Fri Feb 27 09:02:44.006630 2026] [ssl:warn] [pid 13396:tid 464] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Feb 27 09:02:44.040211 2026] [ssl:warn] [pid 13396:tid 464] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Feb 27 09:02:44.068702 2026] [mpm_winnt:notice] [pid 13396:tid 464] AH00354: Child: Starting 150 worker threads.
+[Wed Mar 04 14:49:27.468278 2026] [ssl:warn] [pid 20380:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Mar 04 14:49:27.499886 2026] [core:warn] [pid 20380:tid 452] AH00098: pid file C:/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Mar 04 14:49:27.500891 2026] [ssl:warn] [pid 20380:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Mar 04 14:49:27.557552 2026] [mpm_winnt:notice] [pid 20380:tid 452] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Mar 04 14:49:27.557552 2026] [mpm_winnt:notice] [pid 20380:tid 452] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Mar 04 14:49:27.557552 2026] [core:notice] [pid 20380:tid 452] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Wed Mar 04 14:49:27.560566 2026] [mpm_winnt:notice] [pid 20380:tid 452] AH00418: Parent: Created child process 12152
+[Wed Mar 04 14:49:27.906118 2026] [ssl:warn] [pid 12152:tid 460] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Mar 04 14:49:27.937461 2026] [ssl:warn] [pid 12152:tid 460] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Mar 04 14:49:27.966157 2026] [mpm_winnt:notice] [pid 12152:tid 460] AH00354: Child: Starting 150 worker threads.
+[Tue Mar 10 16:39:11.838716 2026] [ssl:warn] [pid 22336:tid 456] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Mar 10 16:39:11.880676 2026] [core:warn] [pid 22336:tid 456] AH00098: pid file C:/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Mar 10 16:39:11.884431 2026] [ssl:warn] [pid 22336:tid 456] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Mar 10 16:39:11.966738 2026] [mpm_winnt:notice] [pid 22336:tid 456] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Tue Mar 10 16:39:11.966738 2026] [mpm_winnt:notice] [pid 22336:tid 456] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Tue Mar 10 16:39:11.966738 2026] [core:notice] [pid 22336:tid 456] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Tue Mar 10 16:39:11.977107 2026] [mpm_winnt:notice] [pid 22336:tid 456] AH00418: Parent: Created child process 9800
+[Tue Mar 10 16:39:12.291415 2026] [ssl:warn] [pid 9800:tid 456] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Mar 10 16:39:12.328732 2026] [ssl:warn] [pid 9800:tid 456] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Mar 10 16:39:12.363793 2026] [mpm_winnt:notice] [pid 9800:tid 456] AH00354: Child: Starting 150 worker threads.
+[Wed Mar 11 12:15:27.406474 2026] [ssl:warn] [pid 20356:tid 460] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Mar 11 12:15:27.437396 2026] [core:warn] [pid 20356:tid 460] AH00098: pid file C:/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Mar 11 12:15:27.439389 2026] [ssl:warn] [pid 20356:tid 460] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Mar 11 12:15:27.496396 2026] [mpm_winnt:notice] [pid 20356:tid 460] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Mar 11 12:15:27.496396 2026] [mpm_winnt:notice] [pid 20356:tid 460] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Mar 11 12:15:27.496396 2026] [core:notice] [pid 20356:tid 460] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Wed Mar 11 12:15:27.499390 2026] [mpm_winnt:notice] [pid 20356:tid 460] AH00418: Parent: Created child process 20420
+[Wed Mar 11 12:15:27.736397 2026] [ssl:warn] [pid 20420:tid 444] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Mar 11 12:15:27.768396 2026] [ssl:warn] [pid 20420:tid 444] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Mar 11 12:15:27.798397 2026] [mpm_winnt:notice] [pid 20420:tid 444] AH00354: Child: Starting 150 worker threads.
+[Wed Mar 11 13:27:05.957478 2026] [php:warn] [pid 20420:tid 1892] [client 172.16.79.1:61691] PHP Warning:  Undefined array key "HTTP_HOST" in C:\\xampp\\htdocs\\index.php on line 7
+[Sat Mar 14 10:35:01.381852 2026] [php:warn] [pid 20420:tid 1916] [client 172.16.69.110:51831] PHP Warning:  Undefined array key "HTTP_HOST" in C:\\xampp\\htdocs\\index.php on line 7

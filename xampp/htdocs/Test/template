@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Calculate</title>
+</head>
+<body>
+    <form method="get">
+    <div>
+        <select name="operation" id="">
+            <option value="sum">Sum</option>
+            <Subtract value="subtract">Subtract</option>
+        </select>
+    </div>
+    <div>
+        <input type="text" name="number_one"/>
+    </div>
+    <div>
+        <input type="text" name="number_two"/>
+    </div>
+    <div>
+        <input type="submit" name="calculate" value="Calculate!"/>
+    </div>
+</form>
+</body>
+</html>
+
+<?php
+    var_dump($_GET);
+?>
